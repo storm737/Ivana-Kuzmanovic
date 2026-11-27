@@ -1346,6 +1346,7 @@
   .eetp-bottom-solo{grid-template-columns:1fr;text-align:center;}
   .eetp-bottom-solo .eetp-bottom-text{max-width:520px;margin:0 auto;}
   .eetp-bottom-solo .eetp-vid-sub{margin-left:auto;margin-right:auto;}
+  .eetp-bottom-solo .eetp-pdf{text-align:center;}
   .eetp-vid-title{font-family:var(--serif);font-size:1.5rem;font-weight:600;line-height:1.3;color:var(--cream);margin-bottom:10px;}
   .eetp-vid-sub{font-size:.95rem;line-height:1.75;color:var(--sand);margin-bottom:22px;max-width:44ch;}
   .eetp-bottom .eetp-video-frame{border-radius:16px;border:1px solid rgba(46,36,48,.1);box-shadow:0 24px 44px -26px rgba(70,45,90,.6);}
@@ -1486,14 +1487,14 @@
   <input name="subject"><input name="name"><input name="email"><input name="phone"><input name="topic"><textarea name="message"></textarea>
 </form>
 
-<div class="mc-overlay" id="mcOverlay" role="dialog" aria-label="Najava Master Class-a">
+<div class="mc-overlay" id="mcOverlay" role="dialog" aria-label="Najava EET programa">
   <div class="mc-box">
     <button class="mc-close" id="mcClose" aria-label="Zatvori">&times;</button>
-    <span class="mc-eyebrow" data-i18n="mc.overlay.eyebrow">UŽIVO — DODATNI TERMIN</span>
-    <h2 data-i18n="mc.overlay.title">EET Master Class II</h2>
-    <p class="mc-overlay-date" data-i18n="mc.overlay.date">Četvrtak, 26. novembar 2026. u 18:30h</p>
-    <p class="mc-overlay-text" data-i18n="mc.overlay.text">Zbog velikog interesovanja otvaramo dodatni termin.<br>Pridružite se i saznajte kako EET metoda može da pokrene Vašu transformaciju.</p>
-    <a href="#" class="btn btn-solid" id="mcOverlayBtn" data-i18n="mc.overlay.btn">Prijavite se za Master Class</a>
+    <span class="mc-eyebrow" data-i18n="mc.overlay.eyebrow">USKORO — NOVI CIKLUS</span>
+    <h2 data-i18n="mc.overlay.title">EET program</h2>
+    <p class="mc-overlay-date" data-i18n="mc.overlay.date">Četvrtak, 10. decembar 2026.</p>
+    <p class="mc-overlay-text" data-i18n="mc.overlay.text">Autorski mentorski program koji spaja emotivni uvid, rad na potisnutim sadržajima i oslobađanje energetskih blokada.</p>
+    <a href="eet.html#formati" class="btn btn-solid" id="eetOverlayBtn" onclick="document.getElementById('mcClose').click()" data-i18n="mc.overlay.btn">Prijavite se na EET program</a>
   </div>
 </div>
 
@@ -1618,11 +1619,10 @@
           <a class="eetp-signup-link" href="eet-program.html" data-i18n="eetp.su.plan">Pogledajte detaljan plan i program →</a>
         </div>
         <div class="eetp-signup eetp-signup-mc">
-          <span class="eetp-soon eetp-soon-mc"><span class="status-dot"></span><span data-i18n="mc.card.badge">UŽIVO — 26.11.2026. U 18:30H</span></span>
-          <h4 data-i18n="mc.card.title2">Prijavite se na Master Class</h4>
+          <span class="eetp-soon eetp-soon-mc"><span class="status-dot"></span><span data-i18n="mc.card.badge">ODRŽANO — 26.11.2026.</span></span>
+          <h4 data-i18n="mc.card.title2">EET Master Class</h4>
           <p data-i18n="mc.card.desc">Jednokratno online predavanje uživo sa Ivanom: uvod u EET metodu, pitanja i odgovori.</p>
-          <button type="button" class="btn btn-solid eetp-signup-btn" id="openMcSignup" data-i18n="mc.card.btn">Prijavite se</button>
-          <p class="mc-past-note" data-i18n="mc.card.past">EET Master Class I je održan 7.11.2026. Video snimak će uskoro biti dostupan.</p>
+          <p class="mc-past-note" data-i18n="mc.card.past">EET Master Class I (7.11.2026.) i II (26.11.2026.) su održani. Video snimak će uskoro biti dostupan.</p>
         </div>
       </div>
       <div class="eetp-format-extra" id="program">
@@ -1829,16 +1829,16 @@
       "hero.offer2.desc": "Autorski program za dubinsko oslobađanje emotivnih blokada i aktiviranje unutrašnje snage.",
       "common.applyBtn": "PRIJAVITE SE",
       "hero.announce": "USKORO: EET PROGRAM POKREĆE NOVI CIKLUS — ČETVRTAK, 10.12.2026.",
-      "mc.overlay.eyebrow": "UŽIVO — DODATNI TERMIN",
-      "mc.overlay.title": "EET Master Class II",
-      "mc.overlay.date": "Četvrtak, 26. novembar 2026. u 18:30h",
-      "mc.overlay.text": "Zbog velikog interesovanja otvaramo dodatni termin.<br>Pridružite se i saznajte kako EET metoda može da pokrene Vašu transformaciju.",
-      "mc.overlay.btn": "Prijavite se za Master Class",
-      "mc.card.badge": "UŽIVO — 26.11.2026. U 18:30H",
-      "mc.card.title2": "Prijavite se na Master Class",
+      "mc.overlay.eyebrow": "USKORO — NOVI CIKLUS",
+      "mc.overlay.title": "EET program",
+      "mc.overlay.date": "Četvrtak, 10. decembar 2026.",
+      "mc.overlay.text": "Autorski mentorski program koji spaja emotivni uvid, rad na potisnutim sadržajima i oslobađanje energetskih blokada.",
+      "mc.overlay.btn": "Prijavite se na EET program",
+      "mc.card.badge": "ODRŽANO — 26.11.2026.",
+      "mc.card.title2": "EET Master Class",
       "mc.card.desc": "Jednokratno online predavanje uživo sa Ivanom: uvod u EET metodu, pitanja i odgovori.",
       "mc.card.btn": "Prijavite se",
-      "mc.card.past": "EET Master Class I je održan 7.11.2026. Video snimak će uskoro biti dostupan.",
+      "mc.card.past": "EET Master Class I (7.11.2026.) i II (26.11.2026.) su održani. Video snimak će uskoro biti dostupan.",
       "mcModal.title": "Prijava — EET Master Class",
       "mcModal.desc": "26.11.2026. u 18:30h. Ivana će Vam poslati link za pristup uživo predavanju.",
       "mcModal.name": "Ime i prezime",
@@ -1957,16 +1957,16 @@
       "hero.offer2.desc": "An original program for deep release of emotional blockages and activating your inner strength.",
       "common.applyBtn": "SIGN UP",
       "hero.announce": "COMING SOON: NEW EET PROGRAM CYCLE — THURSDAY, DEC 10, 2026.",
-      "mc.overlay.eyebrow": "LIVE — ADDITIONAL DATE",
-      "mc.overlay.title": "EET Master Class II",
-      "mc.overlay.date": "Thursday, November 26, 2026 at 6:30 PM",
-      "mc.overlay.text": "Due to great interest, we are opening an additional session.<br>Join and discover how the EET method can spark your transformation.",
-      "mc.overlay.btn": "Sign up for the Master Class",
-      "mc.card.badge": "LIVE — NOV 26, 2026, 6:30 PM",
-      "mc.card.title2": "Sign up for the Master Class",
+      "mc.overlay.eyebrow": "COMING SOON — NEW CYCLE",
+      "mc.overlay.title": "EET program",
+      "mc.overlay.date": "Thursday, December 10, 2026",
+      "mc.overlay.text": "An original mentoring program combining emotional insight, work on suppressed content and the release of energetic blocks.",
+      "mc.overlay.btn": "Sign up for the EET program",
+      "mc.card.badge": "COMPLETED — NOV 26, 2026",
+      "mc.card.title2": "EET Master Class",
       "mc.card.desc": "A one-time live online session with Ivana: an introduction to the EET method, plus Q&A.",
       "mc.card.btn": "Sign up",
-      "mc.card.past": "EET Master Class I took place on Nov 7, 2026. The video recording will be available soon.",
+      "mc.card.past": "EET Master Class I (Nov 7, 2026) and II (Nov 26, 2026) have taken place. The video recording will be available soon.",
       "mcModal.title": "Sign up — EET Master Class",
       "mcModal.desc": "November 26, 2026 at 6:30 PM. Ivana will send you the link to join the live session.",
       "mcModal.name": "Full name",
@@ -2002,7 +2002,7 @@
       "koucing.b2": "In person or online (via video call)",
       "koucing.b3": "Practical insights and tools for setting boundaries",
       "koucing.cta": "BOOK A CALL",
-      "eet.badge": "New cycle coming soon — November 2026.",
+      "eet.badge": "New cycle coming soon — Dec 10, 2026.",
       "eet.title": "EET – Deep healing and unlocking your potential.",
       "eet.desc": "An original mentoring program combining emotional insight, work with suppressed content, and the release of energetic blockages. This program doesn't stop at \"love yourself\" advice — it guides you through a concrete process of transforming patterns of guilt and insecurity.",
       "eet.f1.title": "Training for Life Coaches",
@@ -2175,7 +2175,6 @@
   const mcSignupSuccess = document.getElementById('mcSignupSuccess');
   const openMcSignup = () => { mcSignupForm.classList.remove('hide'); mcSignupSuccess.classList.remove('show'); mcSignupModal.classList.add('open'); document.body.style.overflow = 'hidden'; };
   const closeMcSignup = () => { mcSignupModal.classList.remove('open'); document.body.style.overflow = ''; };
-  document.getElementById('openMcSignup').addEventListener('click', openMcSignup);
   document.getElementById('closeMcSignup').addEventListener('click', closeMcSignup);
   mcSignupModal.addEventListener('click', (e) => { if(e.target === mcSignupModal) closeMcSignup(); });
   document.addEventListener('keydown', (e) => { if(e.key === 'Escape') closeMcSignup(); });
